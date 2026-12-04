@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#000000">
+  <meta name="description" content="Pink lilies woven from light. An interactive particle bouquet with gentle motion, delicate filaments, and a little room to play.">
+  <title>For Marissa</title>
+  <link rel="icon" href="./favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./app.js"></script>
+</head>
+<body>
+  <main id="experience" aria-label="Interactive lily bouquet">
+    <img id="poster" src="./poster.jpg" alt="Three pink particle lilies, a golden wilted bloom, and a closed bud on green stems against black.">
+    <canvas id="bouquet" role="img" tabindex="0" aria-label="Luminous pink lily bouquet. Move your pointer or drag to turn. Tap or press Enter to scatter and reassemble." aria-describedby="hint"></canvas>
+    <header class="identity"><h1>For Marissa<span aria-hidden="true">.</span></h1></header>
+    <div id="loading" class="loading" role="status" hidden>Gathering light<span aria-hidden="true">…</span></div>
+    <div class="bottom">
+      <div class="caption"><p id="hint">Move to turn <span aria-hidden="true">·</span> Tap to scatter</p><button id="about-button" class="text-button" aria-haspopup="dialog">A letter for you <span aria-hidden="true">♡</span></button></div>
+      <nav class="controls" aria-label="Bouquet controls">
+        <button id="scatter" title="Scatter and reassemble (Enter)">Scatter</button>
+        <button id="pause" aria-pressed="false" title="Pause animation (Space)">Pause</button>
+        <button id="immersive" aria-pressed="false" title="Hide the interface (I). Press Escape to return.">Immerse</button>
+      </nav>
+    </div>
+    <button id="return" hidden>Exit immersion</button>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+    <noscript><p class="fallback-message">Enable JavaScript to bring the bouquet to life.</p></noscript>
+    <dialog id="about" aria-labelledby="about-title">
+      <h2 id="about-title">Dear Marissa,</h2>
+      <div class="letter">
+        <p>I made you these lilies because I wanted to give you something that would make you smile. I hope you’ll open them on an ordinary day and feel a little spoiled.</p>
+        <p>You make my days sweeter just by being in them. I’m really glad I know you.</p>
+        <p class="signoff">With love <span aria-hidden="true">♡</span></p>
+      </div>
+      <button id="close-about" autofocus>Back to the flowers</button>
+      <details class="bouquet-details">
+        <summary>About this bouquet</summary>
+        <p class="keys">Space to pause or play · Enter to scatter when the bouquet is focused · I to immerse · Esc to return</p>
+        <label for="quality">Particle detail</label>
+        <select id="quality"><option value="auto">Automatic</option><option value="high">Full detail</option><option value="low">Gentle on battery</option></select>
+      </details>
+    </dialog>
+  </main>
+</body>
+</html>
