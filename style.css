@@ -10,6 +10,8 @@ main { position: relative; height: 100%; height: 100svh; min-height: 240px; isol
 .identity { position: absolute; top: max(32px, env(safe-area-inset-top)); left: max(40px, env(safe-area-inset-left)); pointer-events: none; }
 h1 { font: 400 48px/1 Georgia, "Times New Roman", serif; margin: 0; letter-spacing: -.045em; }
 h1 span { color: #df91b4; }
+.invitation { margin: 10px 0 0; color: #bfaeb8; font: 400 14px/1.5 Georgia, "Times New Roman", serif; letter-spacing: .015em; }
+.invitation span { color: #efb2d0; padding-left: 3px; }
 .bottom { position: absolute; bottom: max(28px, env(safe-area-inset-bottom)); left: max(40px, env(safe-area-inset-left)); right: max(40px, env(safe-area-inset-right)); display: flex; justify-content: space-between; align-items: end; gap: 24px; }
 .caption p { font-size: 14px; color: #b3a2ac; margin: 0 0 8px; }
 .caption p span { padding: 0 6px; color: #785c6d; }
@@ -17,7 +19,8 @@ button, select { font: inherit; font-size: 14px; border: 1px solid #49353f; bord
 button:hover, select:hover { color: #fff; border-color: #a66b88; background: #170e14; }
 button:disabled { opacity: .4; cursor: wait; }
 button:focus-visible, a:focus-visible, select:focus-visible { outline: 2px solid #f5b8d4; outline-offset: 4px; }
-.text-button { background: none; border: 0; border-radius: 0; padding: 0; min-height: 28px; color: #98828f; font-size: 12px; text-align: left; text-decoration: underline; text-underline-offset: 4px; }
+.text-button { display: inline-flex; align-items: center; gap: 6px; background: rgba(239,178,208,.07); border: 1px solid #80516a; border-radius: 999px; padding: 0 14px; min-height: 40px; color: #efb2d0; font-size: 14px; text-align: left; text-decoration: none; transition: background .2s ease, border-color .2s ease, color .2s ease; }
+.text-button:hover { color: #ffe8f3; border-color: #d28eaf; background: rgba(239,178,208,.14); }
 .controls { display: flex; gap: 8px; }
 .loading { position: absolute; top: 50%; width: 100%; text-align: center; font: 16px Georgia, serif; letter-spacing: .04em; color: #d9a6be; pointer-events: none; }
 body.ready .loading, body.ready #poster { display: none; }
@@ -31,7 +34,7 @@ dialog h2 { font: 400 30px/1.15 Georgia, serif; margin: 0 0 20px; }
 dialog p { font-size: 16px; line-height: 1.65; color: #bfaeb8; }
 .letter p { font: 400 19px/1.55 Georgia, "Times New Roman", serif; color: #e6d5de; }
 .letter .signoff { color: #efb2d0; font-style: italic; margin: 18px 0 24px; }
-.text-button span { color: #efb2d0; margin-left: 3px; display: inline-block; }
+.text-button span { color: #efb2d0; display: inline-block; }
 .bouquet-details { margin-top: 24px; border-top: 1px solid #49353f; padding-top: 14px; }
 .bouquet-details summary { color: #bfaeb8; font-size: 13px; cursor: pointer; }
 .bouquet-details summary:focus-visible { outline: 2px solid #f5b8d4; outline-offset: 4px; }
